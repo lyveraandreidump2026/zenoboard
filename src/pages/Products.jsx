@@ -9,7 +9,7 @@ const specs = [
   { label: 'Thickness', value: '9mm / 12mm / 16mm / 18mm / 25mm' },
   { label: 'Core', value: 'Marine Grade Hardwood' },
   { label: 'Finish', value: 'High-Pressure Laminate (HPL)' },
-  { label: 'Glue', value: 'WBP (Weather & Boil Proof)' },
+  { label: 'Glue', value: 'Enf Grade WBP (Weather & Boil Proof)' },
   { label: 'Grade', value: 'Triple A' },
 ]
 

@@ -82,11 +82,11 @@ export default function ProductDetails() {
               <h3 className="font-bold text-stone-800 mb-5">Material Highlights</h3>
               <div className="space-y-4">
                 {[
-                  { label: 'Grade', value: 'Triple A' },
+                  { label: 'Grade', value: 'AAA+' },
                   { label: 'Core', value: 'Marine Hardwood' },
                   { label: 'Finish', value: 'HPL (High-Pressure Laminate)' },
-                  { label: 'Glue', value: 'WBP Standard' },
-                  { label: 'Surface', value: 'Double-sided' },
+                  { label: 'Glue', value: 'ENF Grade WBP (Weather & Boil Proof)' },
+                  { label: 'Surface', value: 'Double-face Laminate' },
                 ].map((item) => (
                   <div key={item.label} className="flex items-center justify-between py-3 border-b border-stone-50 last:border-0">
                     <span className="text-stone-400 text-sm">{item.label}</span>
