@@ -330,42 +330,6 @@ export const products = [
   },
 
    {
-    id: 'ivory-maple',
-    name: 'Ivory Maple',
-    category: 'Laminated Marine Plywood',
-    finish: 'Ivory Maple',
-    tagline: 'Soft, elegant tones',
-    shortDescription: 'A soft, elegant wood finish that brings a sense of warmth and sophistication to any space.',
-    fullDescription:
-      'Ivory Maple showcases a clean, natural wood appearance that perfectly suits Scandinavian, minimalist, and contemporary designs. Built with Zenoboards premium marine laminated plywood construction, it delivers outstanding durability, moisture resistance, and reliable performance for residential and commercial applications.',
-    price: 'Contact for pricing',
-    rating: 4.9,
-    reviewCount: 35,
-    dimensions: {
-      width: '4 ft (1220 mm)',
-      length: '8 ft (2440 mm)',
-    },
-    thicknesses: ['18mm'],
-    selectedThickness: '18mm',
-    specs: {
-      width: '1220 mm (4 ft)',
-      length: '2440 mm (8 ft)',
-      thickness: '18mm',
-      core: 'Marine Grade Hardwood',
-      finish: 'High-Pressure Laminate (HPL)',
-      glueStandard: 'Enf Grade WBP (Weather & Boil Proof)',
-      grade: 'Grade AAA+',
-      surface: 'Double-sided laminate',
-    },
-    images: [
-      '/patterns/ivory-maple-finish.png',
-    ],
-    color: '#DED0B6',
-    applications: ['Executive Offices', 'Hotel Lobbies', 'Premium Residences', 'Commercial Furniture'],
-    tags: ['Exotic', 'Bold', 'Luxury'],
-  },
-
-   {
     id: 'royal-mahogany',
     name: 'Royal Mahogany',
     category: 'Laminated Marine Plywood',
@@ -401,41 +365,6 @@ export const products = [
     tags: ['Exotic', 'Bold', 'Luxury'],
   },
 
-   {
-    id: 'silver-ash',
-    name: 'Silver Ash',
-    category: 'Laminated Marine Plywood',
-    finish: 'Silver Ash',
-    tagline: 'Rich, warm tones',
-    shortDescription: 'A rich, warm wood finish that adds elegance and sophistication to any space.',
-    fullDescription:
-      'Silver Ash showcases a clean, natural wood appearance that perfectly suits Scandinavian, minimalist, and contemporary designs. Built with Zenoboards premium marine laminated plywood construction, it delivers outstanding durability, moisture resistance, and reliable performance for residential and commercial applications.',
-    price: 'Contact for pricing',
-    rating: 4.9,
-    reviewCount: 35,
-    dimensions: {
-      width: '4 ft (1220 mm)',
-      length: '8 ft (2440 mm)',
-    },
-    thicknesses: ['18mm'],
-    selectedThickness: '18mm',
-    specs: {
-      width: '1220 mm (4 ft)',
-      length: '2440 mm (8 ft)',
-      thickness: '18mm',
-      core: 'Marine Grade Hardwood',
-      finish: 'High-Pressure Laminate (HPL)',
-      glueStandard: 'Enf Grade WBP (Weather & Boil Proof)',
-      grade: 'Grade AAA+',
-      surface: 'Double-sided laminate',
-    },
-    images: [
-      '/patterns/silver-ash.png',
-    ],
-    color: '#AAA9A4',
-    applications: ['Executive Offices', 'Hotel Lobbies', 'Premium Residences', 'Commercial Furniture'],
-    tags: ['Exotic', 'Bold', 'Luxury'],
-  },
 ];
 
 export const applications = [
